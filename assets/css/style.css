@@ -120,6 +120,11 @@ a { color: var(--blue-dark); }
   margin-top: 80px;
   background: linear-gradient(135deg, #1f3b73 0%, #10172a 100%);
 }
+/* Gamepad hero: purple, to match the app icon */
+.hero-gamepad {
+  margin-top: 80px;
+  background: linear-gradient(135deg, #7b4ae0 0%, #3a1c8c 100%);
+}
 .hero p.lead {
   font-size: 1.15rem;
   opacity: 0.92;
@@ -134,6 +139,10 @@ a { color: var(--blue-dark); }
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
   overflow: hidden;
   background: #10172a;
+}
+.hero-shot.landscape {
+  width: min(480px, 100%);
+  border-radius: 24px;
 }
 
 .btn-play {
@@ -232,7 +241,21 @@ section:last-of-type { padding-bottom: 80px; }
   place-items: center;
   font-weight: 700;
 }
-#keyboard-features .card .icon { font-size: 1.4rem; font-weight: 400; }
+#keyboard-features .card .icon,
+#gamepad-features .card .icon { font-size: 1.4rem; font-weight: 400; }
+
+/* "Good to know" box */
+.note {
+  margin-top: 32px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 6px solid #7b4ae0;
+  border-radius: var(--radius);
+  padding: 22px 26px;
+}
+.note h3 { margin: 0 0 8px; font-size: 1.05rem; }
+.note ul { margin: 0; padding-left: 20px; color: var(--muted); }
+.note li { margin-bottom: 4px; }
 
 /* Results legend */
 .results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -326,7 +349,7 @@ section:last-of-type { padding-bottom: 80px; }
   gap: 12px;
 }
 .site-footer a { color: var(--muted); }
-.site-footer nav { display: flex; gap: 18px; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
 
 /* Legal page */
 .legal {
@@ -375,4 +398,9 @@ section:last-of-type { padding-bottom: 80px; }
   .shots figure { scroll-snap-align: start; }
   .site-nav a.hide-sm { display: none; }
   .cta { padding: 32px; }
+}
+@media (max-width: 480px) {
+  .site-header .wrap { gap: 12px; padding: 0 16px; }
+  .site-nav { gap: 14px; }
+  .site-nav a { font-size: 0.88rem; }
 }
