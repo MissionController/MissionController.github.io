@@ -18,31 +18,32 @@
       </a>
       <nav class="site-nav" aria-label="Main">
         <a href="./">Home</a>
-        <a href="./#keyboard">Keyboard &amp; Mouse</a>
+        <a href="./#keyboard">Keyboard</a>
       </nav>
     </div>
   </header>
 
   <main class="legal">
     <h1>Privacy Policy</h1>
-    <p class="meta">Bluetooth Keyboard &amp; Mouse · Effective date: 12 December 2026</p>
+    <p class="meta">Bluetooth Keyboard &amp; Mouse · Effective date: 14 December 2026</p>
 
     <p>
       Bluetooth Keyboard &amp; Mouse ("the app", package <code>com.rdapps.bl.keyboard</code>) lets your Android phone act as a
-      Bluetooth keyboard, mouse and remote for another device. This page explains what the app does with your information.
+      Bluetooth keyboard, mouse and remote for another device. This page explains what information the app handles, who receives it, and the choices you have.
     </p>
 
     <h2>Summary</h2>
     <div class="summary">
       <ul>
-        <li>The app has <strong>no internet permission</strong>. It cannot send data to us or to anyone else over the internet.</li>
-        <li>We do <strong>not</strong> collect, store, sell or share any personal data.</li>
-        <li>There are no ads, analytics, crash reporters or accounts.</li>
+        <li><strong>What you type never goes over the internet.</strong> Keystrokes, text, mouse movements and media commands go only to the device you connected, over Bluetooth.</li>
+        <li>The app is free and shows ads from <strong>Google AdMob</strong>: a banner, and an optional video ad that you can decline. See <a href="#advertising">Advertising</a>.</li>
+        <li>The app uses <strong>Google Analytics for Firebase</strong> to count installs and see how the app is used. See <a href="#analytics">Analytics</a>.</li>
+        <li>We don't run our own servers, have no accounts, and don't sell your personal data.</li>
       </ul>
     </div>
 
     <h2>What stays on your phone</h2>
-    <p>The app saves these items on your phone so it can work. We never receive them:</p>
+    <p>The app saves these items on your phone so it can work. We never receive them, and they are not sent to the ad or analytics services:</p>
     <ul>
       <li>Settings, such as theme, pointer speed and keyboard layout.</li>
       <li>Names and addresses of the Bluetooth devices you connect to, with any nicknames you give them.</li>
@@ -51,7 +52,33 @@
     <p>If Android backup is on for your phone, Android may include these settings in your personal device backup, which Google stores in your own account. You can delete everything by clearing the app's storage or uninstalling the app.</p>
 
     <h2>What is sent over Bluetooth</h2>
-    <p>Keystrokes, text, mouse movements and media commands go <strong>only</strong> to the device you paired and connected, over a direct Bluetooth link. That device receives them the same way it would receive input from a physical keyboard or mouse.</p>
+    <p>Keystrokes, text, mouse movements and media commands go <strong>only</strong> to the device you paired and connected, over a direct Bluetooth link. That device receives them the same way it would receive input from a physical keyboard or mouse. None of this input is shared with the ad or analytics services.</p>
+
+    <h2 id="advertising">Advertising</h2>
+    <p>The app uses the Google Mobile Ads SDK (AdMob) to show a banner at the top of the screen. While a device is connected, the app may also offer one short video ad per connection. You can decline it, and watching it hides the banner until you disconnect. To serve and measure ads and to prevent fraud, Google may collect and process:</p>
+    <ul>
+      <li>Device identifiers, such as the Android advertising ID and app set ID.</li>
+      <li>Approximate location, derived from your IP address.</li>
+      <li>Information about ad views and clicks, and diagnostic data about the ad SDK.</li>
+    </ul>
+    <p>Google uses this data under its own policies. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h2 id="analytics">Analytics</h2>
+    <p>The app uses Google Analytics for Firebase to understand how many people use the app and which features they use, so we can improve it. Firebase collects this automatically:</p>
+    <ul>
+      <li>An app instance ID, and the Android advertising ID where available.</li>
+      <li>Device model, Android version, app version and language.</li>
+      <li>Approximate location (country, region or city), derived from your IP address.</li>
+      <li>Usage events, such as first open, sessions, screens viewed and time spent in the app.</li>
+    </ul>
+    <p>The app does not send Firebase what you type, your clipboard, your Bluetooth devices or your macros and snippets. Firebase processes this data under the <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy information</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>In the European Economic Area, the UK and Switzerland, the app asks for your consent before showing personalised ads. You can change your choice at any time in <strong>Settings → Ad privacy choices</strong> in the app.</li>
+      <li>On any Android phone you can reset or delete your advertising ID, or opt out of personalised ads, in your phone's <strong>Settings → Privacy → Ads</strong>.</li>
+      <li>Uninstalling the app stops all ad and analytics collection by the app.</li>
+    </ul>
 
     <h2>Permissions</h2>
     <table>
@@ -64,8 +91,12 @@
         <tr><td>Notifications</td><td>To show the connection status and the Disconnect button</td></tr>
         <tr><td>Foreground service (connected device)</td><td>To keep the Bluetooth connection alive while you use other apps</td></tr>
         <tr><td>Vibration</td><td>Optional haptic feedback on key presses</td></tr>
+        <tr><td>Internet, network state and advertising ID</td><td>Used only by the AdMob and Firebase SDKs, to load ads and send analytics</td></tr>
       </tbody>
     </table>
+
+    <h2>Motion sensors</h2>
+    <p>The air mouse and the presentation laser pointer read your phone's gyroscope while you use them. These readings are used on the phone only, to move the pointer, and only the resulting mouse movement is sent to your connected device.</p>
 
     <h2>Features handled by other apps</h2>
     <ul>
@@ -74,7 +105,7 @@
     </ul>
 
     <h2>Children's privacy</h2>
-    <p>The app is not directed at children and does not knowingly collect information from anyone.</p>
+    <p>The app is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
 
     <h2>Changes to this policy</h2>
     <p>If this policy changes, we will post the new version on this page and update the effective date above.</p>
