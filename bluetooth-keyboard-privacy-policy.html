@@ -37,8 +37,8 @@
       <ul>
         <li><strong>What you type never goes over the internet.</strong> Keystrokes, text, mouse movements and media commands go only to the device you connected, over Bluetooth.</li>
         <li>The app is free and shows ads from <strong>Google AdMob</strong>: a banner, and an optional video ad that you can decline. See <a href="#advertising">Advertising</a>.</li>
-        <li>The app uses <strong>Google Analytics for Firebase</strong> to count installs and see how the app is used. See <a href="#analytics">Analytics</a>.</li>
-        <li>We don't run our own servers, have no accounts, and don't sell your personal data.</li>
+        <li>The app uses <strong>Google Analytics for Firebase</strong> to see, in aggregate, how the app is used and which features matter. See <a href="#analytics">Usage analytics</a>.</li>
+        <li>AdMob and Analytics are the only parts of the app that use the internet. We don't run our own servers, have no accounts, and don't sell your personal data.</li>
       </ul>
     </div>
 
@@ -63,19 +63,25 @@
     </ul>
     <p>Google uses this data under its own policies. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
 
-    <h2 id="analytics">Analytics</h2>
-    <p>The app uses Google Analytics for Firebase to understand how many people use the app and which features they use, so we can improve it. Firebase collects this automatically:</p>
+    <h2 id="analytics">Usage analytics</h2>
+    <p>The app uses Google Analytics for Firebase to understand how the app is used, for example how often it is opened, which screens are used, and whether ads load. This helps us decide what to fix and improve. Analytics may collect:</p>
     <ul>
-      <li>An app instance ID, and the Android advertising ID where available.</li>
-      <li>Device model, Android version, app version and language.</li>
-      <li>Approximate location (country, region or city), derived from your IP address.</li>
-      <li>Usage events, such as first open, sessions, screens viewed and time spent in the app.</li>
+      <li>An app instance ID (a random identifier for this installation), and the advertising ID if you allow it.</li>
+      <li>Usage events, such as app opens, screen views, session length and ad events.</li>
+      <li>Device information, such as phone model, Android version, language and app version.</li>
+      <li>Approximate location (country or city), derived from your IP address.</li>
     </ul>
-    <p>The app does not send Firebase what you type, your clipboard, your Bluetooth devices or your macros and snippets. Firebase processes this data under the <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy information</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+    <p>Analytics does <strong>not</strong> receive what you type, your clipboard, the names of your Bluetooth devices, or your macros and snippets.</p>
+    <p><strong>Consent comes first.</strong> Each time the app starts, Analytics runs with all storage and advertising uses turned off until the app has checked whether your consent is needed. Until then it sends only basic, identifier-free signals.</p>
+    <ul>
+      <li>In the European Economic Area, the UK and Switzerland, the app stores an analytics identifier, or links analytics to advertising, only if you agree in the consent form. Whatever you don't agree to stays off.</li>
+      <li>Elsewhere, Analytics works normally once the check confirms that consent isn't required.</li>
+    </ul>
+    <p>Google processes this data on our behalf under the <a href="https://firebase.google.com/terms/data-processing-terms" rel="noopener">Firebase data processing terms</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. See also <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and security in Firebase</a>. Data is kept for the retention period set in our Google Analytics property, then deleted.</p>
 
     <h2>Your choices</h2>
     <ul>
-      <li>In the European Economic Area, the UK and Switzerland, the app asks for your consent before showing personalised ads. You can change your choice at any time in <strong>Settings → Ad privacy choices</strong> in the app.</li>
+      <li>In the European Economic Area, the UK and Switzerland, the app asks for your consent before showing personalised ads or using analytics identifiers. You can change your choice at any time in <strong>Settings → Ad privacy choices</strong> in the app.</li>
       <li>On any Android phone you can reset or delete your advertising ID, or opt out of personalised ads, in your phone's <strong>Settings → Privacy → Ads</strong>.</li>
       <li>Uninstalling the app stops all ad and analytics collection by the app.</li>
     </ul>
