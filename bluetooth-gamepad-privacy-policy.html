@@ -25,36 +25,66 @@
 
   <main class="legal">
     <h1>Privacy Policy</h1>
-    <p class="meta">Bluetooth Game Controller · Effective date: 13 December 2026</p>
+    <p class="meta">Bluetooth Game Controller · Effective date: 14 December 2026</p>
 
     <p>
       Bluetooth Game Controller ("the app", package <code>com.rdapps.bl.gamecontroller</code>) lets your Android phone act as a
-      Bluetooth gamepad for another device. This page explains what the app does with your information.
+      Bluetooth game controller for another device. This page explains what information the app handles, who receives it, and the choices you have.
     </p>
 
     <h2>Summary</h2>
     <div class="summary">
       <ul>
-        <li>The app has <strong>no internet permission</strong>. It cannot send data to us or to anyone else over the internet.</li>
-        <li>We do <strong>not</strong> collect, store on a server, sell or share any personal data.</li>
-        <li>There are no ads, analytics, crash reporters or accounts.</li>
+        <li><strong>Your gamepad input never goes over the internet.</strong> Button presses and stick, trigger, tilt and gyro movements go only to the device you connected, over Bluetooth.</li>
+        <li>The app is free and shows ads from <strong>Google AdMob</strong>: a banner, and an optional video ad that you can decline. There are never ads on the controller itself. See <a href="#advertising">Advertising</a>.</li>
+        <li>The app uses <strong>Google Analytics for Firebase</strong> to see, in aggregate, how the app is used and which features matter. See <a href="#analytics">Usage analytics</a>.</li>
+        <li>AdMob and Analytics are the only parts of the app that use the internet. We don't run our own servers, have no accounts, and don't sell your personal data.</li>
       </ul>
     </div>
 
     <h2>What stays on your phone</h2>
-    <p>The app saves these items on your phone so it can work. We never receive them:</p>
+    <p>The app saves these items on your phone so it can work. We never receive them, and they are not sent to the ad or analytics services:</p>
     <ul>
-      <li>Settings, such as button style, stick sensitivity, vibration and tilt or gyro options.</li>
+      <li>Settings, such as theme, button style, stick dead zone and sensitivity, vibration, and tilt or gyro options.</li>
       <li>Names and addresses of the Bluetooth devices you connect to, with any nicknames you give them and the button order you chose for each.</li>
       <li>Controller layouts that you create or import.</li>
     </ul>
     <p>If Android backup is on for your phone, Android may include these settings in your personal device backup, which Google stores in your own account. You can delete everything by clearing the app's storage or uninstalling the app.</p>
 
     <h2>What is sent over Bluetooth</h2>
-    <p>Only gamepad input, meaning button presses and stick and trigger positions, goes to the device you paired and connected, over a direct Bluetooth link. That device receives it the same way it would receive input from a physical game controller.</p>
+    <p>Button presses and stick, trigger, tilt and gyro movements go <strong>only</strong> to the device you paired and connected, over a direct Bluetooth link. That device receives them the same way it would receive input from a physical game controller. None of this input is shared with the ad or analytics services.</p>
 
-    <h2>Motion sensors</h2>
-    <p>When you use tilt steering or gyro aiming, the app reads your phone's gyroscope and accelerometer. These readings are used on the phone only, to move the sticks. They are not stored, and only the resulting stick positions are sent to your connected device.</p>
+    <h2 id="advertising">Advertising</h2>
+    <p>The app uses the Google Mobile Ads SDK (AdMob) to show a banner at the top of screens such as Connect, Layouts and Settings. It never shows ads on the controller or in the layout editor. While a device is connected, the app may also offer one short video ad per connection when you open the controller. You can decline it, and watching it hides the banner until you disconnect. To serve and measure ads and to prevent fraud, Google may collect and process:</p>
+    <ul>
+      <li>Device identifiers, such as the Android advertising ID and app set ID.</li>
+      <li>Approximate location, derived from your IP address.</li>
+      <li>Information about ad views and clicks, and diagnostic data about the ad SDK.</li>
+    </ul>
+    <p>Google uses this data under its own policies. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h2 id="analytics">Usage analytics</h2>
+    <p>The app uses Google Analytics for Firebase to understand how the app is used, for example how often it is opened, which screens are used, and whether ads load. This helps us decide what to fix and improve. Analytics may collect:</p>
+    <ul>
+      <li>An app instance ID (a random identifier for this installation), and the advertising ID if you allow it.</li>
+      <li>Usage events, such as app opens, screen views, session length and ad events.</li>
+      <li>Device information, such as phone model, Android version, language and app version.</li>
+      <li>Approximate location (country or city), derived from your IP address.</li>
+    </ul>
+    <p>Analytics does <strong>not</strong> receive your gamepad input, motion sensor readings, the names of your Bluetooth devices, or your layouts.</p>
+    <p><strong>Consent comes first.</strong> Each time the app starts, Analytics runs with all storage and advertising uses turned off until the app has checked whether your consent is needed. Until then it sends only basic, identifier-free signals.</p>
+    <ul>
+      <li>In the European Economic Area, the UK and Switzerland, the app stores an analytics identifier, or links analytics to advertising, only if you agree in the consent form. Whatever you don't agree to stays off.</li>
+      <li>Elsewhere, Analytics works normally once the check confirms that consent isn't required.</li>
+    </ul>
+    <p>Google processes this data on our behalf under the <a href="https://firebase.google.com/terms/data-processing-terms" rel="noopener">Firebase data processing terms</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. See also <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and security in Firebase</a>. Data is kept for the retention period set in our Google Analytics property, then deleted.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>In the European Economic Area, the UK and Switzerland, the app asks for your consent before showing personalised ads or using analytics identifiers. You can change your choice at any time in <strong>Settings → Ad privacy choices</strong> in the app.</li>
+      <li>On any Android phone you can reset or delete your advertising ID, or opt out of personalised ads, in your phone's <strong>Settings → Privacy → Ads</strong>.</li>
+      <li>Uninstalling the app stops all ad and analytics collection by the app.</li>
+    </ul>
 
     <h2>Permissions</h2>
     <table>
@@ -62,19 +92,23 @@
         <tr><th scope="col">Permission</th><th scope="col">Why it is needed</th></tr>
       </thead>
       <tbody>
-        <tr><td>Nearby devices (Bluetooth connect, advertise and scan)</td><td>To pair with your PC, TV, tablet or phone, make your phone visible and send gamepad input</td></tr>
+        <tr><td>Nearby devices (Bluetooth connect, advertise and scan)</td><td>To pair with your PC, TV, tablet or phone, make your phone visible and send controller input</td></tr>
         <tr><td>Location (Android 9–11 only)</td><td>Older Android versions require it to scan for Bluetooth devices. The app never reads or stores your location</td></tr>
         <tr><td>Notifications</td><td>To show the connection status and the Disconnect button while the controller is running</td></tr>
         <tr><td>Foreground service (connected device)</td><td>To keep the Bluetooth connection alive while the app is in the background</td></tr>
-        <tr><td>Vibration</td><td>Optional haptic feedback on button presses</td></tr>
+        <tr><td>Vibration</td><td>Optional vibration when you press buttons</td></tr>
+        <tr><td>Internet, network state and advertising ID</td><td>Used only by the AdMob and Firebase SDKs, to load ads and send usage statistics</td></tr>
       </tbody>
     </table>
+
+    <h2>Motion sensors</h2>
+    <p>When you use tilt steering or gyro aiming, the app reads your phone's gyroscope and accelerometer. These sensors need no permission. The readings are used on the phone only, to move the sticks. They are not stored or sent to the ad or analytics services, and only the resulting stick positions are sent to your connected device.</p>
 
     <h2>Sharing layouts</h2>
     <p>When you tap <em>Share / export</em> on a layout, the app copies the layout as text to your clipboard and opens Android's share sheet, so you choose where it goes. When you import a layout, the app reads your clipboard only if you tap <em>Paste from clipboard</em>. A layout contains button positions and settings only, never personal information.</p>
 
     <h2>Children's privacy</h2>
-    <p>The app is not directed at children under 13 and does not knowingly collect information from anyone.</p>
+    <p>The app is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
 
     <h2>Changes to this policy</h2>
     <p>If this policy changes, we will post the new version on this page and update the effective date above.</p>
