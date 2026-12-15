@@ -238,7 +238,7 @@
           </a>
         </div>
         <div class="hero-shot">
-          <img src="assets/img/screenshot-1.jpg" alt="App screen showing 'Bluetooth HID is Available'" width="1080" height="2160">
+          <img src="assets/img/hid-available.jpg" alt="App screen showing 'Bluetooth HID Is Available!' with suggested keyboard and game controller apps" width="1080" height="2400">
         </div>
       </div>
     </div>
@@ -270,7 +270,7 @@
           <div class="card">
             <div class="icon">2</div>
             <h3>A clear answer</h3>
-            <p>You get a green, yellow or red result screen that says whether your phone can act as a Human Interface Device.</p>
+            <p>A result card with a green, amber or red icon says whether your phone can act as a Human Interface Device.</p>
           </div>
           <div class="card">
             <div class="icon">3</div>
@@ -284,19 +284,19 @@
     <section id="results">
       <div class="wrap">
         <h2 class="section-title">Reading the result</h2>
-        <p class="section-sub">The colour of the result screen tells you where your phone stands.</p>
+        <p class="section-sub">The colour of the icon on the result card tells you where your phone stands.</p>
         <div class="results">
           <div class="result ok">
             <h3>Green: HID is available</h3>
-            <p>Your phone has the Bluetooth HID profile. It can act as a Bluetooth mouse, keyboard, controller or another Human Interface Device.</p>
+            <p>Your phone has the Bluetooth HID profile. It can act as a Bluetooth mouse, keyboard, controller or another Human Interface Device. The app then suggests <a href="#keyboard">Bluetooth Keyboard &amp; Mouse</a> and <a href="#gamepad">Bluetooth Game Controller</a>.</p>
           </div>
           <div class="result off">
-            <h3>Yellow: Bluetooth is off</h3>
+            <h3>Amber: Bluetooth is off</h3>
             <p>Bluetooth needs to be on for the test. Tap the test button and the app will turn it on for you.</p>
           </div>
           <div class="result no">
             <h3>Red: Not supported</h3>
-            <p>The device has no Bluetooth module, or the HID Device API is not enabled on it. A future system update may enable HID.</p>
+            <p>The device has no Bluetooth module, or the HID Device API is not enabled on it. A future system update may enable HID. Tap Report Device to tell us about your phone.</p>
           </div>
         </div>
       </div>
@@ -306,18 +306,22 @@
       <div class="wrap">
         <h2 class="section-title">Screenshots</h2>
         <p class="section-sub">A simple app with one job.</p>
-        <div class="shots">
+        <div class="shots shots-4">
           <figure>
-            <img src="assets/img/screenshot-1.jpg" alt="Result screen: Bluetooth HID is Available" loading="lazy" width="1080" height="2160">
+            <img src="assets/img/hid-ready.jpg" alt="Start screen: Ready to Test, with the Test HID Compatibility button" loading="lazy" width="1080" height="2400">
+            <figcaption>Ready to test</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/hid-available.jpg" alt="Result screen: Bluetooth HID Is Available, with suggested apps" loading="lazy" width="1080" height="2400">
             <figcaption>HID is available</figcaption>
           </figure>
           <figure>
-            <img src="assets/img/screenshot-2.jpg" alt="Result screen: Bluetooth Device is turned off" loading="lazy" width="1080" height="1870">
+            <img src="assets/img/hid-bluetooth-off.jpg" alt="Result screen: Bluetooth Is Turned Off" loading="lazy" width="1080" height="2400">
             <figcaption>Bluetooth is off</figcaption>
           </figure>
           <figure>
-            <img src="assets/img/screenshot-3.jpg" alt="Result screen: No Bluetooth Device is detected" loading="lazy" width="1080" height="1870">
-            <figcaption>No Bluetooth detected</figcaption>
+            <img src="assets/img/hid-not-supported.jpg" alt="Result screen: No Bluetooth HID Profile Detected, with a Report Device button" loading="lazy" width="1080" height="2400">
+            <figcaption>Not supported</figcaption>
           </figure>
         </div>
       </div>

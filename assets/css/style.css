@@ -264,9 +264,10 @@ section:last-of-type { padding-bottom: 80px; }
 }
 .result h3 { margin: 0 0 6px; font-size: 1.05rem; }
 .result p { margin: 0; color: var(--muted); }
-.result.ok { border-top-color: #7ccf2a; }
-.result.off { border-top-color: #f5c518; }
-.result.no { border-top-color: #e5534b; }
+/* Same status colours as the app's result cards */
+.result.ok { border-top-color: #2e7d32; }
+.result.off { border-top-color: #e09a00; }
+.result.no { border-top-color: #c62828; }
 
 /* Screenshots */
 .shots {
@@ -274,6 +275,7 @@ section:last-of-type { padding-bottom: 80px; }
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
+.shots.shots-4 { grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .shots figure { margin: 0; }
 .shots img {
   border-radius: 18px;
@@ -391,6 +393,7 @@ section:last-of-type { padding-bottom: 80px; }
   .stats li:nth-child(2) { border-right: 0; }
   .stats li:nth-child(-n + 2) { border-bottom: 1px solid var(--line); }
   .shots { grid-template-columns: repeat(3, 70%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .shots.shots-4 { grid-template-columns: repeat(4, 70%); }
   .shots figure { scroll-snap-align: start; }
   .site-nav a.hide-sm { display: none; }
   .cta { padding: 32px; }
