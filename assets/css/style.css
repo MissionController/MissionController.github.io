@@ -60,11 +60,7 @@ a { color: var(--blue-dark); }
   width: 32px;
   height: 32px;
   border-radius: 8px;
-  background: var(--blue-dark);
-  color: #fff;
-  display: grid;
-  place-items: center;
-  font-size: 0.95rem;
+  flex: none;
 }
 .site-nav { display: flex; gap: 22px; }
 .site-nav a {
