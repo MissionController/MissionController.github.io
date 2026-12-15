@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fastbit developer page header (4096 × 2304)</title>
+<!--
+  Google Play developer page header. Rendered at 2048 × 1152 CSS px with a device scale of 2
+  (so 4096 × 2304 output) by build.py. Add ?notext to the URL for the version without the tagline.
+  Keep the key content in the middle: Play crops the edges on some screens.
+-->
+<style>
+  :root {
+    --blue: #2463EB;
+    --violet: #5B2FC0;
+    --ink: #0E1024;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    width: 2048px;
+    height: 1152px;
+    overflow: hidden;
+    font-family: "Roboto", sans-serif;
+  }
+  .stage {
+    position: relative;
+    width: 2048px;
+    height: 1152px;
+    overflow: hidden;
+    background:
+      radial-gradient(900px 600px at 18% 8%, rgba(255,255,255,0.16), transparent 70%),
+      radial-gradient(800px 700px at 92% 100%, rgba(20,0,70,0.35), transparent 70%),
+      linear-gradient(115deg, var(--blue) 0%, #3A47DC 48%, var(--violet) 100%);
+  }
+
+  /* faint diagonal speed lines, a nod to the "fast" in Fastbit */
+  .streaks { position: absolute; inset: 0; opacity: 0.09; }
+
+  /* Tagline */
+  .copy {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: #fff;
+  }
+  .copy h1 {
+    margin: 0;
+    font-weight: 900;
+    font-size: 62px;
+    letter-spacing: -1px;
+    line-height: 1.1;
+  }
+  .copy p {
+    margin: 14px 0 0;
+    font-weight: 400;
+    font-size: 28px;
+    opacity: 0.88;
+  }
+
+  /* The three apps, as labelled chips */
+  .apps {
+    position: absolute;
+    top: 252px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+  }
+  .chip {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 28px 10px 10px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.14);
+    border: 2px solid rgba(255,255,255,0.22);
+    color: #fff;
+    font-weight: 500;
+    font-size: 27px;
+    white-space: nowrap;
+  }
+  .chip img {
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    display: block;
+    box-shadow: 0 6px 14px rgba(10, 6, 50, 0.30);
+  }
+
+  body.notext .copy { display: none; }
+  body.notext .apps { top: 96px; }
+  body.notext .devices { transform: translateY(-120px); }
+
+  /* Devices */
+  .devices { position: absolute; inset: 0; }
+  .phone {
+    position: absolute;
+    background: var(--ink);
+    border-radius: 58px;
+    padding: 16px;
+    box-shadow:
+      0 0 0 3px rgba(255,255,255,0.10) inset,
+      0 50px 90px rgba(10, 6, 50, 0.45),
+      0 16px 30px rgba(10, 6, 50, 0.30);
+  }
+  .phone .screen {
+    width: 100%;
+    height: 100%;
+    border-radius: 44px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .phone .screen img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: top; }
+
+  .portrait { width: 330px; height: 716px; }
+  .landscape { width: 900px; height: 437px; border-radius: 62px; }
+  .landscape .screen { border-radius: 46px; }
+
+  .p-left   { left: 500px;  top: 470px; transform: rotate(-9deg); }
+  .p-right  { left: 1218px; top: 470px; transform: rotate(9deg); }
+  .p-center { left: 574px;  top: 700px; z-index: 2; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <svg class="streaks" width="2048" height="1152" viewBox="0 0 2048 1152" aria-hidden="true">
+    <g stroke="#fff" stroke-linecap="round" fill="none">
+      <line x1="-80" y1="300" x2="430" y2="300" stroke-width="22"/>
+      <line x1="-80" y1="360" x2="330" y2="360" stroke-width="22"/>
+      <line x1="-80" y1="420" x2="230" y2="420" stroke-width="22"/>
+      <line x1="1640" y1="700" x2="2140" y2="700" stroke-width="22"/>
+      <line x1="1760" y1="760" x2="2140" y2="760" stroke-width="22"/>
+      <line x1="1880" y1="820" x2="2140" y2="820" stroke-width="22"/>
+    </g>
+  </svg>
+
+  <div class="copy">
+    <h1>Your phone is the keyboard, mouse and controller</h1>
+    <p>Bluetooth HID apps for Android. Nothing to install on the other device.</p>
+  </div>
+
+  <div class="apps">
+    <div class="chip"><img src="../../assets/img/keyboard-icon.png" alt="">Keyboard &amp; Mouse</div>
+    <div class="chip"><img src="gamepad-icon.png" alt="">Game Controller</div>
+    <div class="chip"><img src="../../assets/img/icon.png" alt="">HID Profile Tester</div>
+  </div>
+
+  <div class="devices">
+    <div class="phone portrait p-left"><div class="screen"><img src="../../assets/img/keyboard-keyboard.jpg" alt=""></div></div>
+    <div class="phone portrait p-right"><div class="screen"><img src="../../assets/img/keyboard-touchpad.jpg" alt=""></div></div>
+    <div class="phone landscape p-center"><div class="screen"><img src="gamepad-screen.png" alt=""></div></div>
+  </div>
+</div>
+<script>
+  if (location.search.includes("notext")) document.body.classList.add("notext");
+</script>
+</body>
+</html>
