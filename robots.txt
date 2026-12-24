@@ -1,0 +1,6 @@
+# Fastbit developer site
+User-agent: *
+Allow: /
+
+# Source files for the Play Store graphics, not pages
+Disallow: /play-store-assets/
